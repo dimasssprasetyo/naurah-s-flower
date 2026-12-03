@@ -1,3 +1,9 @@
+import ctypes
+
+try:
+    ctypes.windll.shcore.SetProcessDpiAwareness(2)
+except:
+    pass
 
 import turtle
 import math
