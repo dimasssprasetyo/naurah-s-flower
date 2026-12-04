@@ -234,7 +234,6 @@ frames[0].save(
     save_all=True,
     append_images=frames[1:],
     duration=100,
-    loop=1,
     disposal=2
 )
 
