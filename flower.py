@@ -26,7 +26,7 @@ s.setup(850, 700)
 s.bgcolor("#14243A")
 
 t = turtle.Turtle()
-t.speed(0)
+t.speed(2)
 t.hideturtle()
 t.pensize(2)
 
